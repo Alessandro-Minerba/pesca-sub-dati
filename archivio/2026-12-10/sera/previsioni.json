@@ -1,0 +1,4076 @@
+{
+ "generato": "2026-12-10T18:01:21+01:00",
+ "demo": false,
+ "profilo": "apneista",
+ "nota": "Punteggio delle CONDIZIONI del mare (0-100), non della resa di pesca. L'onda e' quella del modello Open-Meteo, senza riduzioni. Indicativo, non per la navigazione.",
+ "zone": {
+  "uluzzo": {
+   "nome": "Torre Uluzzo – S. Caterina",
+   "costa": "ionio",
+   "orientamento_gradi": 230,
+   "lat": 40.1439,
+   "lon": 17.9289,
+   "fondale": {
+    "etichetta": "prevalenza posidonia",
+    "noto": true,
+    "recupero_h": 40.0,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 94.3,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T12:00",
+      "2026-12-10T15:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 5.7
+     },
+     "torbidita": {
+      "indice": 44.4,
+      "giudizio": "discreta",
+      "recupero_h": 40.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 71.8,
+       "onda_m": 0.42,
+       "onda_modello_m": 0.42,
+       "vento_kmh": 4.0,
+       "vento_da_gradi": 360,
+       "componente_da_mare_kmh": -2.6,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.36,
+       "mare_lungo_periodo_s": 2.8
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 79.3,
+       "onda_m": 0.4,
+       "onda_modello_m": 0.4,
+       "vento_kmh": 5.2,
+       "vento_da_gradi": 34,
+       "componente_da_mare_kmh": -5.0,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 2.6
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 85.3,
+       "onda_m": 0.38,
+       "onda_modello_m": 0.38,
+       "vento_kmh": 5.4,
+       "vento_da_gradi": 48,
+       "componente_da_mare_kmh": -5.4,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 2.6
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 91.3,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 5.0,
+       "vento_da_gradi": 30,
+       "componente_da_mare_kmh": -4.7,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 2.9
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 94.3,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 5.5,
+       "vento_da_gradi": 23,
+       "componente_da_mare_kmh": -4.9,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 94.3,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 3.8,
+       "vento_da_gradi": 17,
+       "componente_da_mare_kmh": -3.2,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 94.3,
+       "onda_m": 0.3,
+       "onda_modello_m": 0.3,
+       "vento_kmh": 2.6,
+       "vento_da_gradi": 326,
+       "componente_da_mare_kmh": -0.3,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.5
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 94.3,
+       "onda_m": 0.28,
+       "onda_modello_m": 0.28,
+       "vento_kmh": 8.3,
+       "vento_da_gradi": 342,
+       "componente_da_mare_kmh": -3.1,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.5
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 10.6,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [
+      "onshore",
+      "torbida"
+     ],
+     "penalita": {
+      "onde": 67.7,
+      "vento_mare": 14.8,
+      "raffiche": 3.0,
+      "vento_forte": 2.4,
+      "torbida": 2.1
+     },
+     "torbidita": {
+      "indice": 32.2,
+      "giudizio": "discreta",
+      "recupero_h": 40.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 31.4,
+       "onda_m": 0.66,
+       "onda_modello_m": 0.66,
+       "vento_kmh": 13.4,
+       "vento_da_gradi": 188,
+       "componente_da_mare_kmh": 10.0,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 14.1,
+       "onda_m": 0.7,
+       "onda_modello_m": 0.7,
+       "vento_kmh": 19.2,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": 16.1,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 0.0,
+       "onda_m": 0.76,
+       "onda_modello_m": 0.76,
+       "vento_kmh": 24.9,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 20.1,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 4.3
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 0.0,
+       "onda_m": 0.82,
+       "onda_modello_m": 0.82,
+       "vento_kmh": 25.3,
+       "vento_da_gradi": 191,
+       "componente_da_mare_kmh": 19.7,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 4.5
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 0.9,
+       "onda_modello_m": 0.9,
+       "vento_kmh": 26.1,
+       "vento_da_gradi": 192,
+       "componente_da_mare_kmh": 20.6,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 4.8
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 0.96,
+       "onda_modello_m": 0.96,
+       "vento_kmh": 25.3,
+       "vento_da_gradi": 195,
+       "componente_da_mare_kmh": 20.7,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.08,
+       "onda_modello_m": 1.08,
+       "vento_kmh": 23.2,
+       "vento_da_gradi": 193,
+       "componente_da_mare_kmh": 18.5,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.18,
+       "onda_modello_m": 1.18,
+       "vento_kmh": 23.2,
+       "vento_da_gradi": 192,
+       "componente_da_mare_kmh": 18.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 5.2
+      }
+     ]
+    }
+   ]
+  },
+  "nardo": {
+   "nome": "S. Maria al Bagno – Colonne",
+   "costa": "ionio",
+   "orientamento_gradi": 240,
+   "lat": 40.1139,
+   "lon": 17.967,
+   "fondale": {
+    "etichetta": "prevalenza posidonia",
+    "noto": true,
+    "recupero_h": 42.1,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 94.2,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T12:00",
+      "2026-12-10T15:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 5.8
+     },
+     "torbidita": {
+      "indice": 44.8,
+      "giudizio": "discreta",
+      "recupero_h": 42.1
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 71.7,
+       "onda_m": 0.42,
+       "onda_modello_m": 0.42,
+       "vento_kmh": 1.6,
+       "vento_da_gradi": 333,
+       "componente_da_mare_kmh": -0.1,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.36,
+       "mare_lungo_periodo_s": 2.8
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 79.2,
+       "onda_m": 0.4,
+       "onda_modello_m": 0.4,
+       "vento_kmh": 4.6,
+       "vento_da_gradi": 18,
+       "componente_da_mare_kmh": -3.4,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 2.6
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 85.2,
+       "onda_m": 0.38,
+       "onda_modello_m": 0.38,
+       "vento_kmh": 4.3,
+       "vento_da_gradi": 48,
+       "componente_da_mare_kmh": -4.2,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 2.6
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 91.2,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 3.7,
+       "vento_da_gradi": 29,
+       "componente_da_mare_kmh": -3.2,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 2.9
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 94.2,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 4.2,
+       "vento_da_gradi": 20,
+       "componente_da_mare_kmh": -3.2,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 94.2,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 2.7,
+       "vento_da_gradi": 23,
+       "componente_da_mare_kmh": -2.2,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 94.2,
+       "onda_m": 0.3,
+       "onda_modello_m": 0.3,
+       "vento_kmh": 1.1,
+       "vento_da_gradi": 342,
+       "componente_da_mare_kmh": -0.2,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.5
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 94.2,
+       "onda_m": 0.28,
+       "onda_modello_m": 0.28,
+       "vento_kmh": 6.8,
+       "vento_da_gradi": 342,
+       "componente_da_mare_kmh": -1.4,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.5
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 13.5,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [
+      "onshore",
+      "torbida"
+     ],
+     "penalita": {
+      "onde": 67.7,
+      "vento_mare": 8.3,
+      "raffiche": 2.2,
+      "torbida": 2.2,
+      "vento_forte": 1.8
+     },
+     "torbidita": {
+      "indice": 32.5,
+      "giudizio": "discreta",
+      "recupero_h": 42.1
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 35.2,
+       "onda_m": 0.66,
+       "onda_modello_m": 0.66,
+       "vento_kmh": 11.2,
+       "vento_da_gradi": 178,
+       "componente_da_mare_kmh": 5.3,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 22.5,
+       "onda_m": 0.7,
+       "onda_modello_m": 0.7,
+       "vento_kmh": 17.5,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 12.2,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 0.0,
+       "onda_m": 0.76,
+       "onda_modello_m": 0.76,
+       "vento_kmh": 23.4,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 16.3,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 4.3
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 0.0,
+       "onda_m": 0.82,
+       "onda_modello_m": 0.82,
+       "vento_kmh": 23.7,
+       "vento_da_gradi": 193,
+       "componente_da_mare_kmh": 16.2,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 4.5
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 0.9,
+       "onda_modello_m": 0.9,
+       "vento_kmh": 25.1,
+       "vento_da_gradi": 193,
+       "componente_da_mare_kmh": 17.1,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 4.8
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 0.96,
+       "onda_modello_m": 0.96,
+       "vento_kmh": 24.6,
+       "vento_da_gradi": 198,
+       "componente_da_mare_kmh": 18.3,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.08,
+       "onda_modello_m": 1.08,
+       "vento_kmh": 22.5,
+       "vento_da_gradi": 196,
+       "componente_da_mare_kmh": 16.2,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.18,
+       "onda_modello_m": 1.18,
+       "vento_kmh": 22.8,
+       "vento_da_gradi": 196,
+       "componente_da_mare_kmh": 16.4,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 5.2
+      }
+     ]
+    }
+   ]
+  },
+  "sant_andrea": {
+   "nome": "Gallipoli – Isola S. Andrea",
+   "costa": "ionio",
+   "orientamento_gradi": 260,
+   "lat": 40.046,
+   "lon": 17.925,
+   "fondale": {
+    "etichetta": "prevalenza posidonia",
+    "noto": true,
+    "recupero_h": 39.8,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 89.6,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T13:00",
+      "2026-12-10T16:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 9.6,
+      "pioggia": 0.5
+     },
+     "torbidita": {
+      "indice": 57.6,
+      "giudizio": "ridotta",
+      "recupero_h": 39.8
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 51.4,
+       "onda_m": 0.48,
+       "onda_modello_m": 0.48,
+       "vento_kmh": 4.9,
+       "vento_da_gradi": 253,
+       "componente_da_mare_kmh": 4.9,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.36,
+       "mare_lungo_periodo_s": 3.0
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 57.4,
+       "onda_m": 0.46,
+       "onda_modello_m": 0.46,
+       "vento_kmh": 6.8,
+       "vento_da_gradi": 270,
+       "componente_da_mare_kmh": 6.7,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.34,
+       "mare_lungo_periodo_s": 2.7
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 69.4,
+       "onda_m": 0.42,
+       "onda_modello_m": 0.42,
+       "vento_kmh": 4.0,
+       "vento_da_gradi": 265,
+       "componente_da_mare_kmh": 4.0,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.34,
+       "mare_lungo_periodo_s": 2.6
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 80.4,
+       "onda_m": 0.38,
+       "onda_modello_m": 0.38,
+       "vento_kmh": 8.5,
+       "vento_da_gradi": 258,
+       "componente_da_mare_kmh": 8.5,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 2.8
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 86.6,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 8.7,
+       "vento_da_gradi": 275,
+       "componente_da_mare_kmh": 8.4,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 88.9,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 7.6,
+       "vento_da_gradi": 301,
+       "componente_da_mare_kmh": 5.7,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 90.4,
+       "onda_m": 0.3,
+       "onda_modello_m": 0.3,
+       "vento_kmh": 5.4,
+       "vento_da_gradi": 318,
+       "componente_da_mare_kmh": 2.9,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.5
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 90.4,
+       "onda_m": 0.28,
+       "onda_modello_m": 0.28,
+       "vento_kmh": 5.4,
+       "vento_da_gradi": 323,
+       "componente_da_mare_kmh": 2.5,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.5
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 10.9,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [
+      "onshore",
+      "torbida"
+     ],
+     "penalita": {
+      "onde": 69.9,
+      "raffiche": 4.8,
+      "vento_forte": 4.8,
+      "torbida": 4.0,
+      "vento_mare": 2.6
+     },
+     "torbidita": {
+      "indice": 38.7,
+      "giudizio": "discreta",
+      "recupero_h": 39.8
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 31.2,
+       "onda_m": 0.68,
+       "onda_modello_m": 0.68,
+       "vento_kmh": 16.9,
+       "vento_da_gradi": 196,
+       "componente_da_mare_kmh": 7.4,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 6.3,
+       "onda_m": 0.72,
+       "onda_modello_m": 0.72,
+       "vento_kmh": 24.8,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": 11.3,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.7
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 4.0,
+       "onda_m": 0.78,
+       "onda_modello_m": 0.78,
+       "vento_kmh": 25.2,
+       "vento_da_gradi": 190,
+       "componente_da_mare_kmh": 8.6,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 4.3
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 0.0,
+       "onda_m": 0.86,
+       "onda_modello_m": 0.86,
+       "vento_kmh": 24.8,
+       "vento_da_gradi": 193,
+       "componente_da_mare_kmh": 9.7,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 4.5
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 0.96,
+       "onda_modello_m": 0.96,
+       "vento_kmh": 26.3,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": 11.9,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 4.9
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 1.04,
+       "onda_modello_m": 1.04,
+       "vento_kmh": 25.7,
+       "vento_da_gradi": 202,
+       "componente_da_mare_kmh": 13.6,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.16,
+       "onda_modello_m": 1.16,
+       "vento_kmh": 25.2,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": 11.4,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 5.4
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.26,
+       "onda_modello_m": 1.26,
+       "vento_kmh": 24.9,
+       "vento_da_gradi": 200,
+       "componente_da_mare_kmh": 12.5,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 5.5
+      }
+     ]
+    }
+   ]
+  },
+  "baia_verde": {
+   "nome": "Baia Verde – Lido Conchiglie",
+   "costa": "ionio",
+   "orientamento_gradi": 295,
+   "lat": 40.0169,
+   "lon": 17.9872,
+   "fondale": {
+    "etichetta": "prevalenza sabbia",
+    "noto": true,
+    "recupero_h": 42.1,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 90.0,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T13:00",
+      "2026-12-10T16:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 9.2,
+      "pioggia": 0.5
+     },
+     "torbidita": {
+      "indice": 56.4,
+      "giudizio": "ridotta",
+      "recupero_h": 42.1
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 51.8,
+       "onda_m": 0.48,
+       "onda_modello_m": 0.48,
+       "vento_kmh": 4.9,
+       "vento_da_gradi": 253,
+       "componente_da_mare_kmh": 3.6,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.4,
+       "mare_lungo_periodo_s": 2.7
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 57.8,
+       "onda_m": 0.46,
+       "onda_modello_m": 0.46,
+       "vento_kmh": 6.8,
+       "vento_da_gradi": 270,
+       "componente_da_mare_kmh": 6.2,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.34,
+       "mare_lungo_periodo_s": 2.6
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 69.8,
+       "onda_m": 0.42,
+       "onda_modello_m": 0.42,
+       "vento_kmh": 4.0,
+       "vento_da_gradi": 265,
+       "componente_da_mare_kmh": 3.5,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 2.7
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 75.8,
+       "onda_m": 0.4,
+       "onda_modello_m": 0.4,
+       "vento_kmh": 8.5,
+       "vento_da_gradi": 258,
+       "componente_da_mare_kmh": 6.8,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 2.9
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 87.4,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 8.7,
+       "vento_da_gradi": 275,
+       "componente_da_mare_kmh": 8.2,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 89.3,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 7.6,
+       "vento_da_gradi": 301,
+       "componente_da_mare_kmh": 7.6,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 90.8,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 5.4,
+       "vento_da_gradi": 318,
+       "componente_da_mare_kmh": 5.0,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 90.8,
+       "onda_m": 0.28,
+       "onda_modello_m": 0.28,
+       "vento_kmh": 5.4,
+       "vento_da_gradi": 323,
+       "componente_da_mare_kmh": 4.8,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.2
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 9.9,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "onde": 72.9,
+      "raffiche": 4.8,
+      "vento_forte": 4.8,
+      "torbida": 3.8
+     },
+     "torbidita": {
+      "indice": 38.0,
+      "giudizio": "discreta",
+      "recupero_h": 42.1
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 33.6,
+       "onda_m": 0.66,
+       "onda_modello_m": 0.66,
+       "vento_kmh": 16.9,
+       "vento_da_gradi": 196,
+       "componente_da_mare_kmh": -2.6,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 8.7,
+       "onda_m": 0.76,
+       "onda_modello_m": 0.76,
+       "vento_kmh": 24.8,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": -3.5,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 4.5
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 0.0,
+       "onda_m": 0.84,
+       "onda_modello_m": 0.84,
+       "vento_kmh": 25.2,
+       "vento_da_gradi": 190,
+       "componente_da_mare_kmh": -6.5,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.1
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 0.0,
+       "onda_m": 0.96,
+       "onda_modello_m": 0.96,
+       "vento_kmh": 24.8,
+       "vento_da_gradi": 193,
+       "componente_da_mare_kmh": -5.2,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 4.3
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 1.06,
+       "onda_modello_m": 1.06,
+       "vento_kmh": 26.3,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": -3.7,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 4.8
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 1.18,
+       "onda_modello_m": 1.18,
+       "vento_kmh": 25.7,
+       "vento_da_gradi": 202,
+       "componente_da_mare_kmh": -1.3,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.26,
+       "onda_modello_m": 1.26,
+       "vento_kmh": 25.2,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": -3.5,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 5.3
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.36,
+       "onda_modello_m": 1.36,
+       "vento_kmh": 24.9,
+       "vento_da_gradi": 200,
+       "componente_da_mare_kmh": -2.2,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 5.5
+      }
+     ]
+    }
+   ]
+  },
+  "mancaversa": {
+   "nome": "Mancaversa – Torre Suda",
+   "costa": "ionio",
+   "orientamento_gradi": 240,
+   "lat": 39.9416,
+   "lon": 17.9997,
+   "fondale": {
+    "etichetta": "prevalenza roccia",
+    "noto": true,
+    "recupero_h": 38.8,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 89.9,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T13:00",
+      "2026-12-10T16:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 9.0,
+      "pioggia": 1.0
+     },
+     "torbidita": {
+      "indice": 55.6,
+      "giudizio": "ridotta",
+      "recupero_h": 38.8
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 52.0,
+       "onda_m": 0.48,
+       "onda_modello_m": 0.48,
+       "vento_kmh": 4.3,
+       "vento_da_gradi": 246,
+       "componente_da_mare_kmh": 4.3,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.4,
+       "mare_lungo_periodo_s": 2.7
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 58.0,
+       "onda_m": 0.46,
+       "onda_modello_m": 0.46,
+       "vento_kmh": 7.1,
+       "vento_da_gradi": 255,
+       "componente_da_mare_kmh": 6.9,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.34,
+       "mare_lungo_periodo_s": 2.6
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 70.0,
+       "onda_m": 0.42,
+       "onda_modello_m": 0.42,
+       "vento_kmh": 6.5,
+       "vento_da_gradi": 270,
+       "componente_da_mare_kmh": 5.6,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 2.7
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 74.2,
+       "onda_m": 0.4,
+       "onda_modello_m": 0.4,
+       "vento_kmh": 10.1,
+       "vento_da_gradi": 268,
+       "componente_da_mare_kmh": 8.9,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 2.9
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 83.8,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 11.9,
+       "vento_da_gradi": 272,
+       "componente_da_mare_kmh": 10.1,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 89.5,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 11.7,
+       "vento_da_gradi": 288,
+       "componente_da_mare_kmh": 7.8,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 89.5,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 10.0,
+       "vento_da_gradi": 308,
+       "componente_da_mare_kmh": 3.7,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 91.0,
+       "onda_m": 0.28,
+       "onda_modello_m": 0.28,
+       "vento_kmh": 8.2,
+       "vento_da_gradi": 322,
+       "componente_da_mare_kmh": 1.1,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.2
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 1.4,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [
+      "onshore",
+      "torbida"
+     ],
+     "penalita": {
+      "onde": 72.9,
+      "vento_mare": 20.7,
+      "vento_forte": 7.9,
+      "raffiche": 7.4,
+      "torbida": 3.7
+     },
+     "torbidita": {
+      "indice": 37.6,
+      "giudizio": "discreta",
+      "recupero_h": 38.8
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 6.1,
+       "onda_m": 0.66,
+       "onda_modello_m": 0.66,
+       "vento_kmh": 23.2,
+       "vento_da_gradi": 199,
+       "componente_da_mare_kmh": 17.5,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 0.0,
+       "onda_m": 0.76,
+       "onda_modello_m": 0.76,
+       "vento_kmh": 27.4,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": 20.0,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 4.5
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 0.0,
+       "onda_m": 0.84,
+       "onda_modello_m": 0.84,
+       "vento_kmh": 26.1,
+       "vento_da_gradi": 192,
+       "componente_da_mare_kmh": 17.5,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.1
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 0.0,
+       "onda_m": 0.96,
+       "onda_modello_m": 0.96,
+       "vento_kmh": 26.4,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 18.3,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 4.3
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 1.06,
+       "onda_modello_m": 1.06,
+       "vento_kmh": 26.5,
+       "vento_da_gradi": 201,
+       "componente_da_mare_kmh": 20.6,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 4.8
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 1.18,
+       "onda_modello_m": 1.18,
+       "vento_kmh": 26.6,
+       "vento_da_gradi": 205,
+       "componente_da_mare_kmh": 21.8,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.26,
+       "onda_modello_m": 1.26,
+       "vento_kmh": 26.4,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": 19.3,
+       "corrente_kmh": 0.8,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 5.3
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.36,
+       "onda_modello_m": 1.36,
+       "vento_kmh": 26.1,
+       "vento_da_gradi": 203,
+       "componente_da_mare_kmh": 20.8,
+       "corrente_kmh": 0.8,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 5.5
+      }
+     ]
+    }
+   ]
+  },
+  "ugento": {
+   "nome": "Torre S. Giovanni – Ugento",
+   "costa": "ionio",
+   "orientamento_gradi": 220,
+   "lat": 39.868,
+   "lon": 18.0923,
+   "fondale": {
+    "etichetta": "prevalenza posidonia",
+    "noto": true,
+    "recupero_h": 43.2,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 90.7,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T13:00",
+      "2026-12-10T16:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 6.6,
+      "pioggia": 2.0
+     },
+     "torbidita": {
+      "indice": 47.4,
+      "giudizio": "ridotta",
+      "recupero_h": 43.2
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 72.4,
+       "onda_m": 0.42,
+       "onda_modello_m": 0.42,
+       "vento_kmh": 2.5,
+       "vento_da_gradi": 188,
+       "componente_da_mare_kmh": 2.1,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 2.8
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 78.4,
+       "onda_m": 0.4,
+       "onda_modello_m": 0.4,
+       "vento_kmh": 3.1,
+       "vento_da_gradi": 225,
+       "componente_da_mare_kmh": 3.1,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.0
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 78.4,
+       "onda_m": 0.4,
+       "onda_modello_m": 0.4,
+       "vento_kmh": 5.4,
+       "vento_da_gradi": 278,
+       "componente_da_mare_kmh": 2.9,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 84.4,
+       "onda_m": 0.38,
+       "onda_modello_m": 0.38,
+       "vento_kmh": 9.4,
+       "vento_da_gradi": 274,
+       "componente_da_mare_kmh": 5.5,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 90.4,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 11.5,
+       "vento_da_gradi": 274,
+       "componente_da_mare_kmh": 6.8,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 91.9,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 11.0,
+       "vento_da_gradi": 289,
+       "componente_da_mare_kmh": 3.9,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 88.9,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 10.1,
+       "vento_da_gradi": 305,
+       "componente_da_mare_kmh": 0.9,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 93.4,
+       "onda_m": 0.3,
+       "onda_modello_m": 0.3,
+       "vento_kmh": 8.4,
+       "vento_da_gradi": 320,
+       "componente_da_mare_kmh": -1.5,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.0
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 1.1,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [
+      "onshore",
+      "torbida"
+     ],
+     "penalita": {
+      "onde": 75.1,
+      "vento_mare": 29.5,
+      "vento_forte": 7.2,
+      "raffiche": 6.9,
+      "torbida": 2.4
+     },
+     "torbidita": {
+      "indice": 33.3,
+      "giudizio": "discreta",
+      "recupero_h": 43.2
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 4.6,
+       "onda_m": 0.64,
+       "onda_modello_m": 0.64,
+       "vento_kmh": 22.6,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": 20.8,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.1
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 0.0,
+       "onda_m": 0.78,
+       "onda_modello_m": 0.78,
+       "vento_kmh": 27.0,
+       "vento_da_gradi": 196,
+       "componente_da_mare_kmh": 24.7,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 0.0,
+       "onda_m": 0.9,
+       "onda_modello_m": 0.9,
+       "vento_kmh": 25.5,
+       "vento_da_gradi": 193,
+       "componente_da_mare_kmh": 22.7,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 0.0,
+       "onda_m": 1.02,
+       "onda_modello_m": 1.02,
+       "vento_kmh": 26.7,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 24.0,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 5.1
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 1.12,
+       "onda_modello_m": 1.12,
+       "vento_kmh": 25.9,
+       "vento_da_gradi": 201,
+       "componente_da_mare_kmh": 24.5,
+       "corrente_kmh": 0.7,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 1.24,
+       "onda_modello_m": 1.24,
+       "vento_kmh": 26.3,
+       "vento_da_gradi": 203,
+       "componente_da_mare_kmh": 25.2,
+       "corrente_kmh": 0.7,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.3,
+       "onda_modello_m": 1.3,
+       "vento_kmh": 26.3,
+       "vento_da_gradi": 197,
+       "componente_da_mare_kmh": 24.2,
+       "corrente_kmh": 0.7,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.36,
+       "onda_modello_m": 1.36,
+       "vento_kmh": 25.9,
+       "vento_da_gradi": 201,
+       "componente_da_mare_kmh": 24.5,
+       "corrente_kmh": 0.7,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 5.3
+      }
+     ]
+    }
+   ]
+  },
+  "pescoluse": {
+   "nome": "Pescoluse – Torre Pali",
+   "costa": "ionio",
+   "orientamento_gradi": 205,
+   "lat": 39.8199,
+   "lon": 18.1828,
+   "fondale": {
+    "etichetta": "prevalenza roccia",
+    "noto": true,
+    "recupero_h": 38.6,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 89.5,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T13:00",
+      "2026-12-10T16:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 6.9,
+      "pioggia": 1.5,
+      "onde": 1.0
+     },
+     "torbidita": {
+      "indice": 48.6,
+      "giudizio": "ridotta",
+      "recupero_h": 38.6
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 84.1,
+       "onda_m": 0.38,
+       "onda_modello_m": 0.38,
+       "vento_kmh": 3.1,
+       "vento_da_gradi": 144,
+       "componente_da_mare_kmh": 1.5,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 84.1,
+       "onda_m": 0.38,
+       "onda_modello_m": 0.38,
+       "vento_kmh": 1.5,
+       "vento_da_gradi": 166,
+       "componente_da_mare_kmh": 1.2,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 78.1,
+       "onda_m": 0.4,
+       "onda_modello_m": 0.4,
+       "vento_kmh": 2.5,
+       "vento_da_gradi": 270,
+       "componente_da_mare_kmh": 1.1,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 84.1,
+       "onda_m": 0.38,
+       "onda_modello_m": 0.38,
+       "vento_kmh": 7.2,
+       "vento_da_gradi": 276,
+       "componente_da_mare_kmh": 2.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 82.6,
+       "onda_m": 0.38,
+       "onda_modello_m": 0.38,
+       "vento_kmh": 9.7,
+       "vento_da_gradi": 274,
+       "componente_da_mare_kmh": 3.5,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 87.1,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 9.9,
+       "vento_da_gradi": 289,
+       "componente_da_mare_kmh": 1.0,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 91.6,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 9.5,
+       "vento_da_gradi": 299,
+       "componente_da_mare_kmh": -0.7,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 93.1,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 8.1,
+       "vento_da_gradi": 315,
+       "componente_da_mare_kmh": -2.8,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.1
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 5.9,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [
+      "onshore",
+      "torbida"
+     ],
+     "penalita": {
+      "onde": 75.1,
+      "vento_mare": 20.8,
+      "torbida": 2.5,
+      "raffiche": 2.1,
+      "vento_forte": 1.2
+     },
+     "torbidita": {
+      "indice": 33.6,
+      "giudizio": "discreta",
+      "recupero_h": 38.6
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 25.4,
+       "onda_m": 0.62,
+       "onda_modello_m": 0.62,
+       "vento_kmh": 15.2,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 14.9,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 0.0,
+       "onda_m": 0.78,
+       "onda_modello_m": 0.78,
+       "vento_kmh": 20.4,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 20.0,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.3
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 0.0,
+       "onda_m": 0.92,
+       "onda_modello_m": 0.92,
+       "vento_kmh": 20.7,
+       "vento_da_gradi": 193,
+       "componente_da_mare_kmh": 20.2,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.5
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 0.0,
+       "onda_m": 1.04,
+       "onda_modello_m": 1.04,
+       "vento_kmh": 21.0,
+       "vento_da_gradi": 192,
+       "componente_da_mare_kmh": 20.5,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 5.5
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 1.14,
+       "onda_modello_m": 1.14,
+       "vento_kmh": 20.3,
+       "vento_da_gradi": 200,
+       "componente_da_mare_kmh": 20.2,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 5.6
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 1.26,
+       "onda_modello_m": 1.26,
+       "vento_kmh": 22.0,
+       "vento_da_gradi": 198,
+       "componente_da_mare_kmh": 21.8,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 5.6
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.32,
+       "onda_modello_m": 1.32,
+       "vento_kmh": 22.8,
+       "vento_da_gradi": 196,
+       "componente_da_mare_kmh": 22.5,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 5.6
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.38,
+       "onda_modello_m": 1.38,
+       "vento_kmh": 21.6,
+       "vento_da_gradi": 198,
+       "componente_da_mare_kmh": 21.4,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 5.5
+      }
+     ]
+    }
+   ]
+  },
+  "torre_vado": {
+   "nome": "Torre Vado – Felloniche",
+   "costa": "ionio",
+   "orientamento_gradi": 213,
+   "lat": 39.802,
+   "lon": 18.2734,
+   "fondale": {
+    "etichetta": "prevalenza roccia",
+    "noto": true,
+    "recupero_h": 40.1,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 92.3,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T13:00",
+      "2026-12-10T16:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 6.9,
+      "pioggia": 0.5
+     },
+     "torbidita": {
+      "indice": 48.4,
+      "giudizio": "ridotta",
+      "recupero_h": 40.1
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 90.1,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 3.3,
+       "vento_da_gradi": 221,
+       "componente_da_mare_kmh": 3.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 90.1,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 3.4,
+       "vento_da_gradi": 238,
+       "componente_da_mare_kmh": 3.1,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 82.6,
+       "onda_m": 0.38,
+       "onda_modello_m": 0.38,
+       "vento_kmh": 4.7,
+       "vento_da_gradi": 274,
+       "componente_da_mare_kmh": 2.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 90.1,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 6.7,
+       "vento_da_gradi": 286,
+       "componente_da_mare_kmh": 2.0,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 85.6,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 9.0,
+       "vento_da_gradi": 272,
+       "componente_da_mare_kmh": 4.6,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 91.6,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 11.3,
+       "vento_da_gradi": 292,
+       "componente_da_mare_kmh": 2.2,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 93.1,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 12.2,
+       "vento_da_gradi": 298,
+       "componente_da_mare_kmh": 1.1,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 93.1,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 9.4,
+       "vento_da_gradi": 310,
+       "componente_da_mare_kmh": -1.1,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.2
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 5.7,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [
+      "onshore",
+      "torbida"
+     ],
+     "penalita": {
+      "onde": 71.4,
+      "vento_mare": 23.5,
+      "vento_forte": 2.8,
+      "raffiche": 2.5,
+      "torbida": 2.4
+     },
+     "torbidita": {
+      "indice": 33.1,
+      "giudizio": "discreta",
+      "recupero_h": 40.1
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 24.4,
+       "onda_m": 0.6,
+       "onda_modello_m": 0.6,
+       "vento_kmh": 17.0,
+       "vento_da_gradi": 201,
+       "componente_da_mare_kmh": 16.6,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.8
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 0.0,
+       "onda_m": 0.74,
+       "onda_modello_m": 0.74,
+       "vento_kmh": 22.0,
+       "vento_da_gradi": 195,
+       "componente_da_mare_kmh": 20.9,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 4.8
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 0.0,
+       "onda_m": 0.88,
+       "onda_modello_m": 0.88,
+       "vento_kmh": 23.0,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 21.7,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 0.0,
+       "onda_m": 0.98,
+       "onda_modello_m": 0.98,
+       "vento_kmh": 21.5,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 20.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 1.1,
+       "onda_modello_m": 1.1,
+       "vento_kmh": 21.2,
+       "vento_da_gradi": 201,
+       "componente_da_mare_kmh": 20.7,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 5.5
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 1.2,
+       "onda_modello_m": 1.2,
+       "vento_kmh": 22.1,
+       "vento_da_gradi": 202,
+       "componente_da_mare_kmh": 21.7,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 5.7
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.28,
+       "onda_modello_m": 1.28,
+       "vento_kmh": 22.4,
+       "vento_da_gradi": 199,
+       "componente_da_mare_kmh": 21.7,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 5.7
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.34,
+       "onda_modello_m": 1.34,
+       "vento_kmh": 23.1,
+       "vento_da_gradi": 195,
+       "componente_da_mare_kmh": 22.0,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 5.6
+      }
+     ]
+    }
+   ]
+  },
+  "capo_leuca": {
+   "nome": "Capo di Leuca – Meliso",
+   "costa": "ionio",
+   "orientamento_gradi": 175,
+   "lat": 39.7716,
+   "lon": 18.3798,
+   "fondale": {
+    "etichetta": "prevalenza roccia",
+    "noto": true,
+    "recupero_h": 24.0,
+    "manuale": true
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 95.6,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T13:00",
+      "2026-12-10T16:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 3.6,
+      "pioggia": 0.5
+     },
+     "torbidita": {
+      "indice": 37.4,
+      "giudizio": "discreta",
+      "recupero_h": 24.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 96.4,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 3.3,
+       "vento_da_gradi": 221,
+       "componente_da_mare_kmh": 2.3,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 96.4,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 3.4,
+       "vento_da_gradi": 238,
+       "componente_da_mare_kmh": 1.5,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 91.9,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 4.7,
+       "vento_da_gradi": 274,
+       "componente_da_mare_kmh": -0.7,
+       "corrente_kmh": 0.8,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 93.4,
+       "onda_m": 0.36,
+       "onda_modello_m": 0.36,
+       "vento_kmh": 6.7,
+       "vento_da_gradi": 286,
+       "componente_da_mare_kmh": -2.4,
+       "corrente_kmh": 0.8,
+       "mare_lungo_m": 0.32,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 91.9,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 9.0,
+       "vento_da_gradi": 272,
+       "componente_da_mare_kmh": -1.1,
+       "corrente_kmh": 0.8,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 94.9,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 11.3,
+       "vento_da_gradi": 292,
+       "componente_da_mare_kmh": -5.1,
+       "corrente_kmh": 0.8,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 96.4,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 12.2,
+       "vento_da_gradi": 298,
+       "componente_da_mare_kmh": -6.6,
+       "corrente_kmh": 0.9,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 96.4,
+       "onda_m": 0.3,
+       "onda_modello_m": 0.3,
+       "vento_kmh": 9.4,
+       "vento_da_gradi": 310,
+       "componente_da_mare_kmh": -6.6,
+       "corrente_kmh": 0.9,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.4
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 7.7,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [
+      "onshore",
+      "torbida"
+     ],
+     "penalita": {
+      "onde": 67.0,
+      "vento_mare": 22.5,
+      "vento_forte": 2.8,
+      "raffiche": 2.5,
+      "torbida": 0.8
+     },
+     "torbidita": {
+      "indice": 27.8,
+      "giudizio": "discreta",
+      "recupero_h": 24.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 33.0,
+       "onda_m": 0.56,
+       "onda_modello_m": 0.56,
+       "vento_kmh": 17.0,
+       "vento_da_gradi": 201,
+       "componente_da_mare_kmh": 15.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.5
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 0.0,
+       "onda_m": 0.7,
+       "onda_modello_m": 0.7,
+       "vento_kmh": 22.0,
+       "vento_da_gradi": 195,
+       "componente_da_mare_kmh": 20.7,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.7
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 0.0,
+       "onda_m": 0.84,
+       "onda_modello_m": 0.84,
+       "vento_kmh": 23.0,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 21.7,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.8
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 0.0,
+       "onda_m": 0.94,
+       "onda_modello_m": 0.94,
+       "vento_kmh": 21.5,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": 20.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 1.06,
+       "onda_modello_m": 1.06,
+       "vento_kmh": 21.2,
+       "vento_da_gradi": 201,
+       "componente_da_mare_kmh": 19.1,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 5.4
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 1.16,
+       "onda_modello_m": 1.16,
+       "vento_kmh": 22.1,
+       "vento_da_gradi": 202,
+       "componente_da_mare_kmh": 19.7,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 5.6
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.24,
+       "onda_modello_m": 1.24,
+       "vento_kmh": 22.4,
+       "vento_da_gradi": 199,
+       "componente_da_mare_kmh": 20.5,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 5.7
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.32,
+       "onda_modello_m": 1.32,
+       "vento_kmh": 23.1,
+       "vento_da_gradi": 195,
+       "componente_da_mare_kmh": 21.7,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 5.6
+      }
+     ]
+    }
+   ]
+  },
+  "novaglie": {
+   "nome": "Novaglie – Ciolo",
+   "costa": "adriatico",
+   "orientamento_gradi": 95,
+   "lat": 39.8403,
+   "lon": 18.4206,
+   "fondale": {
+    "etichetta": "prevalenza roccia",
+    "noto": true,
+    "recupero_h": 38.8,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 94.5,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T08:00",
+      "2026-12-10T11:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 4.7,
+      "pioggia": 0.5
+     },
+     "torbidita": {
+      "indice": 41.1,
+      "giudizio": "discreta",
+      "recupero_h": 38.8
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 95.3,
+       "onda_m": 0.28,
+       "onda_modello_m": 0.28,
+       "vento_kmh": 4.6,
+       "vento_da_gradi": 231,
+       "componente_da_mare_kmh": -3.3,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 95.3,
+       "onda_m": 0.28,
+       "onda_modello_m": 0.28,
+       "vento_kmh": 3.3,
+       "vento_da_gradi": 257,
+       "componente_da_mare_kmh": -3.1,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 93.8,
+       "onda_m": 0.3,
+       "onda_modello_m": 0.3,
+       "vento_kmh": 2.3,
+       "vento_da_gradi": 252,
+       "componente_da_mare_kmh": -2.1,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 95.3,
+       "onda_m": 0.3,
+       "onda_modello_m": 0.3,
+       "vento_kmh": 3.3,
+       "vento_da_gradi": 257,
+       "componente_da_mare_kmh": -3.1,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 92.3,
+       "onda_m": 0.28,
+       "onda_modello_m": 0.28,
+       "vento_kmh": 6.8,
+       "vento_da_gradi": 270,
+       "componente_da_mare_kmh": -6.8,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 93.8,
+       "onda_m": 0.28,
+       "onda_modello_m": 0.28,
+       "vento_kmh": 9.3,
+       "vento_da_gradi": 283,
+       "componente_da_mare_kmh": -9.2,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 95.3,
+       "onda_m": 0.26,
+       "onda_modello_m": 0.26,
+       "vento_kmh": 9.8,
+       "vento_da_gradi": 306,
+       "componente_da_mare_kmh": -8.4,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 95.3,
+       "onda_m": 0.26,
+       "onda_modello_m": 0.26,
+       "vento_kmh": 8.3,
+       "vento_da_gradi": 326,
+       "componente_da_mare_kmh": -5.2,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.24,
+       "mare_lungo_periodo_s": 3.4
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 32.5,
+     "fascia": "Sconsigliato",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [],
+     "penalita": {
+      "onde": 53.3,
+      "raffiche": 4.2,
+      "vento_forte": 3.4
+     },
+     "torbidita": {
+      "indice": 24.8,
+      "giudizio": "buona",
+      "recupero_h": 38.8
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 61.0,
+       "onda_m": 0.48,
+       "onda_modello_m": 0.48,
+       "vento_kmh": 15.5,
+       "vento_da_gradi": 192,
+       "componente_da_mare_kmh": -1.9,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 39.2,
+       "onda_m": 0.58,
+       "onda_modello_m": 0.58,
+       "vento_kmh": 21.7,
+       "vento_da_gradi": 191,
+       "componente_da_mare_kmh": -2.3,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 3.9
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 17.1,
+       "onda_m": 0.7,
+       "onda_modello_m": 0.7,
+       "vento_kmh": 24.8,
+       "vento_da_gradi": 189,
+       "componente_da_mare_kmh": -1.7,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 3.8
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 4.8,
+       "onda_m": 0.82,
+       "onda_modello_m": 0.82,
+       "vento_kmh": 24.0,
+       "vento_da_gradi": 189,
+       "componente_da_mare_kmh": -1.7,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 0.92,
+       "onda_modello_m": 0.92,
+       "vento_kmh": 23.9,
+       "vento_da_gradi": 196,
+       "componente_da_mare_kmh": -4.6,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 1.04,
+       "onda_modello_m": 1.04,
+       "vento_kmh": 24.7,
+       "vento_da_gradi": 199,
+       "componente_da_mare_kmh": -6.0,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 5.5
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.12,
+       "onda_modello_m": 1.12,
+       "vento_kmh": 24.5,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": -3.8,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 5.7
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.18,
+       "onda_modello_m": 1.18,
+       "vento_kmh": 25.1,
+       "vento_da_gradi": 187,
+       "componente_da_mare_kmh": -0.9,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.3,
+       "mare_lungo_periodo_s": 5.7
+      }
+     ]
+    }
+   ]
+  },
+  "tricase": {
+   "nome": "Tricase – Marina Serra",
+   "costa": "adriatico",
+   "orientamento_gradi": 100,
+   "lat": 39.9252,
+   "lon": 18.4273,
+   "fondale": {
+    "etichetta": "prevalenza roccia",
+    "noto": true,
+    "recupero_h": 34.5,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 97.8,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T08:00",
+      "2026-12-10T11:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 1.4,
+      "pioggia": 0.5
+     },
+     "torbidita": {
+      "indice": 29.9,
+      "giudizio": "discreta",
+      "recupero_h": 34.5
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 98.6,
+       "onda_m": 0.18,
+       "onda_modello_m": 0.18,
+       "vento_kmh": 4.6,
+       "vento_da_gradi": 231,
+       "componente_da_mare_kmh": -3.0,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 3.0
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 98.6,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 3.3,
+       "vento_da_gradi": 257,
+       "componente_da_mare_kmh": -3.0,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 97.1,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 2.3,
+       "vento_da_gradi": 252,
+       "componente_da_mare_kmh": -2.0,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 98.6,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 3.3,
+       "vento_da_gradi": 257,
+       "componente_da_mare_kmh": -3.0,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 95.6,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 6.8,
+       "vento_da_gradi": 270,
+       "componente_da_mare_kmh": -6.7,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 97.1,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 9.3,
+       "vento_da_gradi": 283,
+       "componente_da_mare_kmh": -9.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 98.6,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 9.8,
+       "vento_da_gradi": 306,
+       "componente_da_mare_kmh": -8.8,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 98.6,
+       "onda_m": 0.18,
+       "onda_modello_m": 0.18,
+       "vento_kmh": 8.3,
+       "vento_da_gradi": 326,
+       "componente_da_mare_kmh": -5.8,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.3
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 58.4,
+     "fascia": "Discreto",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [],
+     "penalita": {
+      "onde": 24.7,
+      "raffiche": 4.2,
+      "vento_forte": 3.4
+     },
+     "torbidita": {
+      "indice": 15.7,
+      "giudizio": "buona",
+      "recupero_h": 34.5
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 100.0,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 15.5,
+       "vento_da_gradi": 192,
+       "componente_da_mare_kmh": -0.5,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 66.0,
+       "onda_m": 0.44,
+       "onda_modello_m": 0.44,
+       "vento_kmh": 21.7,
+       "vento_da_gradi": 191,
+       "componente_da_mare_kmh": -0.4,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 36.9,
+       "onda_m": 0.52,
+       "onda_modello_m": 0.52,
+       "vento_kmh": 24.8,
+       "vento_da_gradi": 189,
+       "componente_da_mare_kmh": 0.4,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.3
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 24.6,
+       "onda_m": 0.64,
+       "onda_modello_m": 0.64,
+       "vento_kmh": 24.0,
+       "vento_da_gradi": 189,
+       "componente_da_mare_kmh": 0.4,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 4.7
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 14.3,
+       "onda_m": 0.74,
+       "onda_modello_m": 0.74,
+       "vento_kmh": 23.9,
+       "vento_da_gradi": 196,
+       "componente_da_mare_kmh": -2.5,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 5.1
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 0.86,
+       "onda_modello_m": 0.86,
+       "vento_kmh": 24.7,
+       "vento_da_gradi": 199,
+       "componente_da_mare_kmh": -3.9,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 5.4
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 0.92,
+       "onda_modello_m": 0.92,
+       "vento_kmh": 24.5,
+       "vento_da_gradi": 194,
+       "componente_da_mare_kmh": -1.7,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 5.5
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 0.96,
+       "onda_modello_m": 0.96,
+       "vento_kmh": 25.1,
+       "vento_da_gradi": 187,
+       "componente_da_mare_kmh": 1.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.34,
+       "mare_lungo_periodo_s": 5.3
+      }
+     ]
+    }
+   ]
+  },
+  "castro": {
+   "nome": "Castro – Andrano",
+   "costa": "adriatico",
+   "orientamento_gradi": 116,
+   "lat": 39.9811,
+   "lon": 18.4451,
+   "fondale": {
+    "etichetta": "prevalenza roccia",
+    "noto": true,
+    "recupero_h": 37.2,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 97.5,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T10:00",
+      "2026-12-10T13:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 1.7,
+      "pioggia": 0.5
+     },
+     "torbidita": {
+      "indice": 30.6,
+      "giudizio": "discreta",
+      "recupero_h": 37.2
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 98.3,
+       "onda_m": 0.18,
+       "onda_modello_m": 0.18,
+       "vento_kmh": 5.0,
+       "vento_da_gradi": 249,
+       "componente_da_mare_kmh": -3.4,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 3.0
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 95.3,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 3.8,
+       "vento_da_gradi": 287,
+       "componente_da_mare_kmh": -3.8,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.1
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 96.8,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 2.5,
+       "vento_da_gradi": 270,
+       "componente_da_mare_kmh": -2.2,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 98.3,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 2.5,
+       "vento_da_gradi": 262,
+       "componente_da_mare_kmh": -2.1,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 98.3,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 4.9,
+       "vento_da_gradi": 287,
+       "componente_da_mare_kmh": -4.8,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 95.3,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 7.2,
+       "vento_da_gradi": 297,
+       "componente_da_mare_kmh": -7.2,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 90.8,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 6.7,
+       "vento_da_gradi": 324,
+       "componente_da_mare_kmh": -5.9,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 98.3,
+       "onda_m": 0.18,
+       "onda_modello_m": 0.18,
+       "vento_kmh": 6.0,
+       "vento_da_gradi": 343,
+       "componente_da_mare_kmh": -4.1,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.3
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 61.5,
+     "fascia": "Buono",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [],
+     "penalita": {
+      "onde": 24.7,
+      "raffiche": 2.6,
+      "vento_forte": 2.0
+     },
+     "torbidita": {
+      "indice": 17.2,
+      "giudizio": "buona",
+      "recupero_h": 37.2
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 100.0,
+       "onda_m": 0.34,
+       "onda_modello_m": 0.34,
+       "vento_kmh": 13.0,
+       "vento_da_gradi": 186,
+       "componente_da_mare_kmh": 4.4,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 71.5,
+       "onda_m": 0.44,
+       "onda_modello_m": 0.44,
+       "vento_kmh": 19.5,
+       "vento_da_gradi": 185,
+       "componente_da_mare_kmh": 7.0,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.2
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 40.3,
+       "onda_m": 0.52,
+       "onda_modello_m": 0.52,
+       "vento_kmh": 23.6,
+       "vento_da_gradi": 187,
+       "componente_da_mare_kmh": 7.7,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 4.3
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 17.6,
+       "onda_m": 0.64,
+       "onda_modello_m": 0.64,
+       "vento_kmh": 25.6,
+       "vento_da_gradi": 183,
+       "componente_da_mare_kmh": 10.0,
+       "corrente_kmh": 0.0,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 4.7
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 11.9,
+       "onda_m": 0.74,
+       "onda_modello_m": 0.74,
+       "vento_kmh": 24.7,
+       "vento_da_gradi": 188,
+       "componente_da_mare_kmh": 7.6,
+       "corrente_kmh": 0.2,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 5.1
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.5,
+       "onda_m": 0.86,
+       "onda_modello_m": 0.86,
+       "vento_kmh": 24.4,
+       "vento_da_gradi": 189,
+       "componente_da_mare_kmh": 7.1,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 5.4
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 0.92,
+       "onda_modello_m": 0.92,
+       "vento_kmh": 25.7,
+       "vento_da_gradi": 191,
+       "componente_da_mare_kmh": 6.7,
+       "corrente_kmh": 0.3,
+       "mare_lungo_m": 0.28,
+       "mare_lungo_periodo_s": 5.5
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 0.96,
+       "onda_modello_m": 0.96,
+       "vento_kmh": 24.5,
+       "vento_da_gradi": 183,
+       "componente_da_mare_kmh": 9.6,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.34,
+       "mare_lungo_periodo_s": 5.3
+      }
+     ]
+    }
+   ]
+  },
+  "badisco": {
+   "nome": "S. Cesarea – Porto Badisco",
+   "costa": "adriatico",
+   "orientamento_gradi": 115,
+   "lat": 40.0479,
+   "lon": 18.5097,
+   "fondale": {
+    "etichetta": "sabbia e roccia",
+    "noto": true,
+    "recupero_h": 36.0,
+    "manuale": true
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 95.0,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T10:00",
+      "2026-12-10T13:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 4.2,
+      "pioggia": 0.5
+     },
+     "torbidita": {
+      "indice": 39.3,
+      "giudizio": "discreta",
+      "recupero_h": 36.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 95.8,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 5.0,
+       "vento_da_gradi": 249,
+       "componente_da_mare_kmh": -3.5,
+       "corrente_kmh": 0.9,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.0
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 92.8,
+       "onda_m": 0.22,
+       "onda_modello_m": 0.22,
+       "vento_kmh": 3.8,
+       "vento_da_gradi": 287,
+       "componente_da_mare_kmh": -3.8,
+       "corrente_kmh": 0.9,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 94.3,
+       "onda_m": 0.22,
+       "onda_modello_m": 0.22,
+       "vento_kmh": 2.5,
+       "vento_da_gradi": 270,
+       "componente_da_mare_kmh": -2.3,
+       "corrente_kmh": 0.9,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 95.8,
+       "onda_m": 0.22,
+       "onda_modello_m": 0.22,
+       "vento_kmh": 2.5,
+       "vento_da_gradi": 262,
+       "componente_da_mare_kmh": -2.1,
+       "corrente_kmh": 0.9,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 95.8,
+       "onda_m": 0.22,
+       "onda_modello_m": 0.22,
+       "vento_kmh": 4.9,
+       "vento_da_gradi": 287,
+       "componente_da_mare_kmh": -4.9,
+       "corrente_kmh": 0.9,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 92.8,
+       "onda_m": 0.22,
+       "onda_modello_m": 0.22,
+       "vento_kmh": 7.2,
+       "vento_da_gradi": 297,
+       "componente_da_mare_kmh": -7.2,
+       "corrente_kmh": 0.9,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 88.3,
+       "onda_m": 0.22,
+       "onda_modello_m": 0.22,
+       "vento_kmh": 6.7,
+       "vento_da_gradi": 324,
+       "componente_da_mare_kmh": -5.9,
+       "corrente_kmh": 1.0,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 95.8,
+       "onda_m": 0.22,
+       "onda_modello_m": 0.22,
+       "vento_kmh": 6.0,
+       "vento_da_gradi": 343,
+       "componente_da_mare_kmh": -4.0,
+       "corrente_kmh": 1.0,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 3.4
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 46.0,
+     "fascia": "Discreto",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [],
+     "penalita": {
+      "onde": 42.1,
+      "raffiche": 2.6,
+      "vento_forte": 2.0
+     },
+     "torbidita": {
+      "indice": 23.0,
+      "giudizio": "buona",
+      "recupero_h": 36.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 79.0,
+       "onda_m": 0.42,
+       "onda_modello_m": 0.42,
+       "vento_kmh": 13.0,
+       "vento_da_gradi": 186,
+       "componente_da_mare_kmh": 4.2,
+       "corrente_kmh": 0.8,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 4.8
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 51.3,
+       "onda_m": 0.52,
+       "onda_modello_m": 0.52,
+       "vento_kmh": 19.5,
+       "vento_da_gradi": 185,
+       "componente_da_mare_kmh": 6.7,
+       "corrente_kmh": 0.7,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 29.3,
+       "onda_m": 0.62,
+       "onda_modello_m": 0.62,
+       "vento_kmh": 23.6,
+       "vento_da_gradi": 187,
+       "componente_da_mare_kmh": 7.3,
+       "corrente_kmh": 0.7,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 7.4,
+       "onda_m": 0.74,
+       "onda_modello_m": 0.74,
+       "vento_kmh": 25.6,
+       "vento_da_gradi": 183,
+       "componente_da_mare_kmh": 9.6,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.5
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 0.0,
+       "onda_m": 0.86,
+       "onda_modello_m": 0.86,
+       "vento_kmh": 24.7,
+       "vento_da_gradi": 188,
+       "componente_da_mare_kmh": 7.2,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.9
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 0.98,
+       "onda_modello_m": 0.98,
+       "vento_kmh": 24.4,
+       "vento_da_gradi": 189,
+       "componente_da_mare_kmh": 6.7,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 6.2
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.06,
+       "onda_modello_m": 1.06,
+       "vento_kmh": 25.7,
+       "vento_da_gradi": 191,
+       "componente_da_mare_kmh": 6.2,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 6.2
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.12,
+       "onda_modello_m": 1.12,
+       "vento_kmh": 24.5,
+       "vento_da_gradi": 183,
+       "componente_da_mare_kmh": 9.2,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.22,
+       "mare_lungo_periodo_s": 6.1
+      }
+     ]
+    }
+   ]
+  },
+  "otranto": {
+   "nome": "Otranto – Punta Palascia",
+   "costa": "adriatico",
+   "orientamento_gradi": 95,
+   "lat": 40.122,
+   "lon": 18.5461,
+   "fondale": {
+    "etichetta": "sabbia e roccia",
+    "noto": true,
+    "recupero_h": 36.0,
+    "manuale": true
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 94.8,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T10:00",
+      "2026-12-10T13:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 4.4,
+      "pioggia": 0.5
+     },
+     "torbidita": {
+      "indice": 39.8,
+      "giudizio": "discreta",
+      "recupero_h": 36.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 95.6,
+       "onda_m": 0.18,
+       "onda_modello_m": 0.18,
+       "vento_kmh": 4.7,
+       "vento_da_gradi": 238,
+       "componente_da_mare_kmh": -3.8,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 92.6,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 3.0,
+       "vento_da_gradi": 256,
+       "componente_da_mare_kmh": -2.8,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 94.1,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 2.5,
+       "vento_da_gradi": 262,
+       "componente_da_mare_kmh": -2.4,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 95.6,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 2.5,
+       "vento_da_gradi": 278,
+       "componente_da_mare_kmh": -2.5,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 95.6,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 5.1,
+       "vento_da_gradi": 315,
+       "componente_da_mare_kmh": -3.9,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 83.6,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 6.9,
+       "vento_da_gradi": 309,
+       "componente_da_mare_kmh": -5.7,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 94.1,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 5.2,
+       "vento_da_gradi": 326,
+       "componente_da_mare_kmh": -3.3,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 95.6,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 6.2,
+       "vento_da_gradi": 350,
+       "componente_da_mare_kmh": -1.6,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.2
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 52.0,
+     "fascia": "Discreto",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [],
+     "penalita": {
+      "onde": 38.7,
+      "raffiche": 1.7,
+      "vento_forte": 1.0
+     },
+     "torbidita": {
+      "indice": 23.1,
+      "giudizio": "buona",
+      "recupero_h": 36.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 85.0,
+       "onda_m": 0.4,
+       "onda_modello_m": 0.4,
+       "vento_kmh": 11.9,
+       "vento_da_gradi": 185,
+       "componente_da_mare_kmh": 0.0,
+       "corrente_kmh": 0.9,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 55.0,
+       "onda_m": 0.5,
+       "onda_modello_m": 0.5,
+       "vento_kmh": 16.6,
+       "vento_da_gradi": 182,
+       "componente_da_mare_kmh": 0.9,
+       "corrente_kmh": 0.7,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 36.2,
+       "onda_m": 0.6,
+       "onda_modello_m": 0.6,
+       "vento_kmh": 21.4,
+       "vento_da_gradi": 187,
+       "componente_da_mare_kmh": -0.7,
+       "corrente_kmh": 0.7,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.3
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 15.5,
+       "onda_m": 0.7,
+       "onda_modello_m": 0.7,
+       "vento_kmh": 24.9,
+       "vento_da_gradi": 182,
+       "componente_da_mare_kmh": 1.3,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.5
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 4.2,
+       "onda_m": 0.82,
+       "onda_modello_m": 0.82,
+       "vento_kmh": 23.6,
+       "vento_da_gradi": 187,
+       "componente_da_mare_kmh": -0.8,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.6
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.0,
+       "onda_m": 0.92,
+       "onda_modello_m": 0.92,
+       "vento_kmh": 22.8,
+       "vento_da_gradi": 186,
+       "componente_da_mare_kmh": -0.4,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 5.7
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.0,
+       "onda_modello_m": 1.0,
+       "vento_kmh": 23.9,
+       "vento_da_gradi": 191,
+       "componente_da_mare_kmh": -2.5,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 5.7
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.08,
+       "onda_modello_m": 1.08,
+       "vento_kmh": 22.4,
+       "vento_da_gradi": 184,
+       "componente_da_mare_kmh": 0.4,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 5.7
+      }
+     ]
+    }
+   ]
+  },
+  "alimini": {
+   "nome": "Alimini – Torre dell'Orso",
+   "costa": "adriatico",
+   "orientamento_gradi": 82,
+   "lat": 40.2197,
+   "lon": 18.4971,
+   "fondale": {
+    "etichetta": "prevalenza posidonia",
+    "noto": true,
+    "recupero_h": 36.8,
+    "manuale": false
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 95.7,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T11:00",
+      "2026-12-10T14:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 4.3
+     },
+     "torbidita": {
+      "indice": 39.6,
+      "giudizio": "discreta",
+      "recupero_h": 36.8
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 95.7,
+       "onda_m": 0.18,
+       "onda_modello_m": 0.18,
+       "vento_kmh": 4.8,
+       "vento_da_gradi": 228,
+       "componente_da_mare_kmh": -4.0,
+       "corrente_kmh": 1.0,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 94.2,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 3.7,
+       "vento_da_gradi": 241,
+       "componente_da_mare_kmh": -3.5,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 94.2,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 3.1,
+       "vento_da_gradi": 249,
+       "componente_da_mare_kmh": -3.0,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.4
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 95.7,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 3.8,
+       "vento_da_gradi": 287,
+       "componente_da_mare_kmh": -3.4,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.3
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 95.7,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 5.6,
+       "vento_da_gradi": 320,
+       "componente_da_mare_kmh": -3.0,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 95.7,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 7.5,
+       "vento_da_gradi": 325,
+       "componente_da_mare_kmh": -3.4,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 95.7,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 4.4,
+       "vento_da_gradi": 325,
+       "componente_da_mare_kmh": -2.0,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 95.7,
+       "onda_m": 0.2,
+       "onda_modello_m": 0.2,
+       "vento_kmh": 7.3,
+       "vento_da_gradi": 349,
+       "componente_da_mare_kmh": -0.4,
+       "corrente_kmh": 1.1,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.2
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 56.1,
+     "fascia": "Discreto",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [],
+     "penalita": {
+      "onde": 38.7
+     },
+     "torbidita": {
+      "indice": 21.1,
+      "giudizio": "buona",
+      "recupero_h": 36.8
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 85.0,
+       "onda_m": 0.4,
+       "onda_modello_m": 0.4,
+       "vento_kmh": 9.7,
+       "vento_da_gradi": 182,
+       "componente_da_mare_kmh": -1.7,
+       "corrente_kmh": 0.8,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.0
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 55.0,
+       "onda_m": 0.5,
+       "onda_modello_m": 0.5,
+       "vento_kmh": 13.0,
+       "vento_da_gradi": 178,
+       "componente_da_mare_kmh": -1.4,
+       "corrente_kmh": 0.8,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.2
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 44.0,
+       "onda_m": 0.6,
+       "onda_modello_m": 0.6,
+       "vento_kmh": 18.0,
+       "vento_da_gradi": 183,
+       "componente_da_mare_kmh": -3.4,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 5.3
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 21.9,
+       "onda_m": 0.7,
+       "onda_modello_m": 0.7,
+       "vento_kmh": 22.7,
+       "vento_da_gradi": 182,
+       "componente_da_mare_kmh": -3.9,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.5
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 10.5,
+       "onda_m": 0.82,
+       "onda_modello_m": 0.82,
+       "vento_kmh": 21.4,
+       "vento_da_gradi": 187,
+       "componente_da_mare_kmh": -5.5,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 5.6
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 0.2,
+       "onda_m": 0.92,
+       "onda_modello_m": 0.92,
+       "vento_kmh": 21.4,
+       "vento_da_gradi": 187,
+       "componente_da_mare_kmh": -5.5,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.14,
+       "mare_lungo_periodo_s": 5.7
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 0.0,
+       "onda_m": 1.0,
+       "onda_modello_m": 1.0,
+       "vento_kmh": 20.0,
+       "vento_da_gradi": 188,
+       "componente_da_mare_kmh": -5.5,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 5.7
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 0.0,
+       "onda_m": 1.08,
+       "onda_modello_m": 1.08,
+       "vento_kmh": 18.1,
+       "vento_da_gradi": 186,
+       "componente_da_mare_kmh": -4.4,
+       "corrente_kmh": 0.6,
+       "mare_lungo_m": 0.2,
+       "mare_lungo_periodo_s": 5.7
+      }
+     ]
+    }
+   ]
+  },
+  "san_foca": {
+   "nome": "San Foca – Roca",
+   "costa": "adriatico",
+   "orientamento_gradi": 50,
+   "lat": 40.3178,
+   "lon": 18.4333,
+   "fondale": {
+    "etichetta": "sabbia e roccia",
+    "noto": true,
+    "recupero_h": 36.0,
+    "manuale": true
+   },
+   "giorni": [
+    {
+     "giorno": "2026-12-10",
+     "punteggio": 98.9,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-10T11:00",
+      "2026-12-10T14:00"
+     ],
+     "avvisi": [
+      "torbida"
+     ],
+     "penalita": {
+      "torbida": 1.1
+     },
+     "torbidita": {
+      "indice": 28.8,
+      "giudizio": "discreta",
+      "recupero_h": 36.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-10T08:00",
+       "punteggio": 98.9,
+       "onda_m": 0.14,
+       "onda_modello_m": 0.14,
+       "vento_kmh": 4.5,
+       "vento_da_gradi": 241,
+       "componente_da_mare_kmh": -4.4,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.08,
+       "mare_lungo_periodo_s": 2.5
+      },
+      {
+       "ora": "2026-12-10T09:00",
+       "punteggio": 97.4,
+       "onda_m": 0.12,
+       "onda_modello_m": 0.12,
+       "vento_kmh": 4.8,
+       "vento_da_gradi": 257,
+       "componente_da_mare_kmh": -4.3,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.06,
+       "mare_lungo_periodo_s": 2.5
+      },
+      {
+       "ora": "2026-12-10T10:00",
+       "punteggio": 97.4,
+       "onda_m": 0.12,
+       "onda_modello_m": 0.12,
+       "vento_kmh": 4.4,
+       "vento_da_gradi": 261,
+       "componente_da_mare_kmh": -3.8,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.06,
+       "mare_lungo_periodo_s": 2.5
+      },
+      {
+       "ora": "2026-12-10T11:00",
+       "punteggio": 98.9,
+       "onda_m": 0.12,
+       "onda_modello_m": 0.12,
+       "vento_kmh": 6.1,
+       "vento_da_gradi": 298,
+       "componente_da_mare_kmh": -2.3,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.08,
+       "mare_lungo_periodo_s": 2.5
+      },
+      {
+       "ora": "2026-12-10T12:00",
+       "punteggio": 98.9,
+       "onda_m": 0.14,
+       "onda_modello_m": 0.14,
+       "vento_kmh": 7.9,
+       "vento_da_gradi": 317,
+       "componente_da_mare_kmh": -0.4,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.08,
+       "mare_lungo_periodo_s": 2.4
+      },
+      {
+       "ora": "2026-12-10T13:00",
+       "punteggio": 98.9,
+       "onda_m": 0.14,
+       "onda_modello_m": 0.14,
+       "vento_kmh": 7.7,
+       "vento_da_gradi": 319,
+       "componente_da_mare_kmh": -0.1,
+       "corrente_kmh": 0.5,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 2.3
+      },
+      {
+       "ora": "2026-12-10T14:00",
+       "punteggio": 98.9,
+       "onda_m": 0.14,
+       "onda_modello_m": 0.14,
+       "vento_kmh": 7.4,
+       "vento_da_gradi": 321,
+       "componente_da_mare_kmh": 0.1,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 2.4
+      },
+      {
+       "ora": "2026-12-10T15:00",
+       "punteggio": 98.9,
+       "onda_m": 0.16,
+       "onda_modello_m": 0.16,
+       "vento_kmh": 10.7,
+       "vento_da_gradi": 340,
+       "componente_da_mare_kmh": 3.7,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 2.6
+      }
+     ]
+    },
+    {
+     "giorno": "2026-12-11",
+     "punteggio": 88.8,
+     "fascia": "Ottimo",
+     "finestra_migliore": [
+      "2026-12-11T08:00",
+      "2026-12-11T11:00"
+     ],
+     "avvisi": [],
+     "penalita": {
+      "onde": 7.0
+     },
+     "torbidita": {
+      "indice": 11.6,
+      "giudizio": "buona",
+      "recupero_h": 36.0
+     },
+     "ore": [
+      {
+       "ora": "2026-12-11T08:00",
+       "punteggio": 100.0,
+       "onda_m": 0.24,
+       "onda_modello_m": 0.24,
+       "vento_kmh": 10.8,
+       "vento_da_gradi": 176,
+       "componente_da_mare_kmh": -6.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.06,
+       "mare_lungo_periodo_s": 2.9
+      },
+      {
+       "ora": "2026-12-11T09:00",
+       "punteggio": 100.0,
+       "onda_m": 0.32,
+       "onda_modello_m": 0.32,
+       "vento_kmh": 14.1,
+       "vento_da_gradi": 174,
+       "componente_da_mare_kmh": -7.9,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.08,
+       "mare_lungo_periodo_s": 2.6
+      },
+      {
+       "ora": "2026-12-11T10:00",
+       "punteggio": 79.0,
+       "onda_m": 0.42,
+       "onda_modello_m": 0.42,
+       "vento_kmh": 17.6,
+       "vento_da_gradi": 180,
+       "componente_da_mare_kmh": -11.3,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.1,
+       "mare_lungo_periodo_s": 2.5
+      },
+      {
+       "ora": "2026-12-11T11:00",
+       "punteggio": 57.2,
+       "onda_m": 0.46,
+       "onda_modello_m": 0.46,
+       "vento_kmh": 23.0,
+       "vento_da_gradi": 180,
+       "componente_da_mare_kmh": -14.8,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.12,
+       "mare_lungo_periodo_s": 2.6
+      },
+      {
+       "ora": "2026-12-11T12:00",
+       "punteggio": 52.3,
+       "onda_m": 0.48,
+       "onda_modello_m": 0.48,
+       "vento_kmh": 22.1,
+       "vento_da_gradi": 186,
+       "componente_da_mare_kmh": -15.9,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.16,
+       "mare_lungo_periodo_s": 2.9
+      },
+      {
+       "ora": "2026-12-11T13:00",
+       "punteggio": 42.5,
+       "onda_m": 0.52,
+       "onda_modello_m": 0.52,
+       "vento_kmh": 23.0,
+       "vento_da_gradi": 190,
+       "componente_da_mare_kmh": -17.6,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.18,
+       "mare_lungo_periodo_s": 3.0
+      },
+      {
+       "ora": "2026-12-11T14:00",
+       "punteggio": 43.2,
+       "onda_m": 0.54,
+       "onda_modello_m": 0.54,
+       "vento_kmh": 21.0,
+       "vento_da_gradi": 186,
+       "componente_da_mare_kmh": -15.1,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.26,
+       "mare_lungo_periodo_s": 3.2
+      },
+      {
+       "ora": "2026-12-11T15:00",
+       "punteggio": 46.3,
+       "onda_m": 0.56,
+       "onda_modello_m": 0.56,
+       "vento_kmh": 17.7,
+       "vento_da_gradi": 185,
+       "componente_da_mare_kmh": -12.5,
+       "corrente_kmh": 0.4,
+       "mare_lungo_m": 0.34,
+       "mare_lungo_periodo_s": 3.5
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
